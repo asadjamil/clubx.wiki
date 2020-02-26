@@ -1,0 +1,2 @@
+Snooker Management System (SMS)
+Snooker Management System designed to control the game logic of snooker along with triggering of physical lights of snooker table using Raspberry Pi (server written in Python). System maintains the state of game like Pause, Play.
